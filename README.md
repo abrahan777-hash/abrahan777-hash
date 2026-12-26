@@ -76,26 +76,6 @@ Animaciones creativas desarrolladas con Python.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:080D18,50:00D9FF,100:080D18" width="100%" alt=""/>
 
-## 🏙️ Mi ciudad de código en 3D
-
-<div align="center">
-
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Contribuciones en 3D"/>
-
-</div>
-
----
-
-## 🐍 Mis contribuciones
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/abrahan777-hash/abrahan777-hash/output/snake.svg" width="100%" alt="Serpiente de contribuciones"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:080D18,50:00D9FF,100:080D18" width="100%" alt=""/>
-
 ## 📊 Mi actividad
 
 <div align="center">
